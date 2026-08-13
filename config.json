@@ -8,9 +8,9 @@
     "enabled": false
   },
   "app": {
-    "latestVersion": "1.1.0",
+    "latestVersion": "1.2.0",
     "minVersion": "1.1.0",
-    "downloadUrl": "https://github.com/Pandaver/UnicomHelper/releases/download/v1.1.0/app-release.apk",
-    "changelog": "修复已知问题"
+    "downloadUrl": "https://github.com/Pandaver/UnicomHelper/releases/download/v1.2.0/app-release.apk",
+    "changelog": "新增支付宝15元通用立减金六通道直兑；激活码状态仅以象非象查询结果为准；修复应用内更新版本识别和安装提示。旧版若未能打开系统安装器，请从GitHub Release手动安装一次。"
   }
 }
